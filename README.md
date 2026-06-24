@@ -1,0 +1,2 @@
+# minipay
+all upi payments 
